@@ -1,0 +1,12 @@
+streamlit
+whois
+python-whois
+requests
+validators
+playwright
+asyncio
+nest-asyncio
+beautifulsoup4
+ImageHash
+Pillow
+dnspython
